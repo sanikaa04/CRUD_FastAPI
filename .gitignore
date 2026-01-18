@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+myenv/
+venv/
+
+# Environment variables
+.env
+
+# Frontend
+node_modules/
+frontend/node_modules/
